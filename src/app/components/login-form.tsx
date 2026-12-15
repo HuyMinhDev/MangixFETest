@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import {
   useCallback,
   useEffect,
@@ -194,6 +195,9 @@ export default function LoginForm({
         </h1>
         <p className="form-description">Bạn đã đăng nhập vào Mangix.</p>
         {user.email && <p className="auth-user-email">{user.email}</p>}
+        <Link className="text-button" href="/tiktok">
+          Test TikTok rewards
+        </Link>
         <button
           type="button"
           className="submit-button auth-logout"

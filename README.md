@@ -4,6 +4,8 @@ Google login setup, local environment, API/session behavior and validation comma
 
 Facebook SDK, app settings and the shared login session: [Facebook login guide](docs/facebook-login.md).
 
+TikTok account linking test page (`/tiktok`), TikTok app settings and environment: [TikTok link guide](docs/tiktok-link.md).
+
 ## Getting Started
 
 First, run the development server:
